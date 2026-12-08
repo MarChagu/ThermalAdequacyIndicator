@@ -1,0 +1,20 @@
+# Data (too large; downloaded by the user, see README)
+*.nc
+TA_data/
+
+# Outputs of a run
+*_output/
+
+# R session files
+.Rhistory
+.RData
+*.RData
+.Rproj.user/
+.Rapp.history
+
+# Big or old files that do not belong in the repository
+*.zip
+*.rds
+
+# macOS
+.DS_Store

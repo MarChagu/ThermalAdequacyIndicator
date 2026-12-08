@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below (and the associated article once published)."
+type: software
+title: "Thermal Adequacy (TA) pipeline for bigeye tuna larvae in the Tropical Atlantic"
+abstract: >-
+  R pipeline that computes a Thermal Adequacy indicator (TA) for bigeye tuna
+  (Thunnus obesus) larvae from satellite sea surface temperature (1982-2021)
+  and CMIP6 projections (SSP1-2.6, SSP2-4.5, SSP5-8.5; 2081-2100) in the
+  Tropical Atlantic. The TA curve is derived from the larval occurrence-SST
+  relationship of Reglero et al. (2014).
+authors:
+  - family-names: "Chaguaceda Sarmiento"
+    given-names: "Mar"
+    orcid: "https://orcid.org/0009-0004-6730-556X"   
+version: "1.0.0"
+date-released: "2026-XX-XX"                          # FILL: date of the GitHub release
+doi: "10.5281/zenodo.XXXXXXX"                        # FILL: version DOI given by Zenodo
+repository-code: "https://github.com/YOUR_USER/YOUR_REPO"   # FILL
+license: PolyForm-Noncommercial-1.0.0
+keywords:
+  - bigeye tuna
+  - larvae
+  - thermal adequacy
+  - sea surface temperature
+  - CMIP6
+  - Tropical Atlantic
+# After the article is published, uncomment and fill:
+# preferred-citation:
+#   type: article
+#   authors:
+#     - family-names: "Chaguaceda Sarmiento"
+#       given-names: "Mar"
+#   title: "FILL: article title"
+#   journal: "ICES Journal of Marine Science"
+#   year: 2027
+#   doi: "FILL"
